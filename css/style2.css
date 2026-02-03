@@ -1,0 +1,86 @@
+:root{
+    --primary-color:#09206a;
+    --secondery-color:#fff;
+    --padding:20px;
+    
+}
+
+h1{
+    background-color: var(--primary-color);
+    color: var(--secondery-color);
+    padding: var(--padding);
+}
+
+p{
+    background-color: var(--primary-color);
+    color: var(--secondery-color);
+    padding: var(--padding);
+}
+
+#example-one{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    background: yellow;
+    border-radius: 10px;
+}
+/* webkit-border-radius */
+/* moz-border-radius */
+#example-two{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border: 3px solid yellow;
+    border-radius: 10px;
+}
+
+#example-three{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    background: url(../pexels-francesco-ungaro-998641.jpg);
+}
+
+#example-four{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    background: yellow;
+    border-radius: 5px 60px 5px;
+}
+
+#example-five{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    background: yellow;
+    border-radius: 30px/10px ;
+}
+
+.module{
+    width: 200px;
+    height: 100px;
+    border: 20px solid;
+    background: #09206a;
+    border-image: url(../pexels-francesco-ungaro-998641.jpg) 25 25;
+}
+
+#example-six{
+    width: 300px;
+    height: 200px;
+    border: 2px solid black;
+    background:
+    url(../pexels-francesco-ungaro-998641.jpg) no-repeat center/180px 120px,
+    url(../istockphoto-1458215547-612x612.jpg);
+
+}
+
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    box-shadow: 15px 10px 5px 2px gray;
+}
+
+
